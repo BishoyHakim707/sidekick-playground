@@ -1,0 +1,30 @@
+- id: R1
+  title: Task list
+  owner: Mona
+  check:
+    - file_exists: app/tasks.py
+    - file_exists: tests/test_tasks.py
+- id: R2
+  title: Task priorities
+  owner: Karim
+  check:
+    - file_exists: app/priority.py
+    - file_exists: tests/test_priority.py
+- id: R3
+  title: Due dates
+  owner: Youssef
+  check:
+    - file_exists: app/due.py
+    - file_exists: tests/test_due.py
+- id: R4
+  title: Project report
+  owner: Mona
+  check:
+    - sections_present:
+        file: docs/report.md
+        sections: [Overview, Design, Testing]
+- id: R5
+  title: README
+  owner: Karim
+  check:
+    - file_exists: README.md
